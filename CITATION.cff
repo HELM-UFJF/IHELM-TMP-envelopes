@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "IHELM-TMP-envelopes: MATLAB code for interval holomorphic power flow with sensitivity-based corner envelopes"
+type: software
+authors:
+  - family-names: "Lima"
+    given-names: "Glaucus R. S."
+    affiliation: "Federal University of Juiz de Fora, Brazil"
+  - family-names: "Oliveira"
+    given-names: "Edimar J."
+    affiliation: "Federal University of Juiz de Fora, Brazil"
+  - family-names: "Oliveira"
+    given-names: "Leonardo W."
+    affiliation: "Federal University of Juiz de Fora, Brazil"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - holomorphic embedding
+  - interval power flow
+  - uncertainty
+  - Monte Carlo
